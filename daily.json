@@ -3791,6 +3791,54 @@
         }
       ],
       "isoWeek": "2026-W53"
+    },
+    {
+      "counts": {
+        "forwardMoves": 0,
+        "itemsDelivered": 0,
+        "itemsStarted": 0,
+        "itemsStopped": 0,
+        "netThroughput": 0,
+        "rework": 0,
+        "wipEndOfDay": 0
+      },
+      "date": "2026-12-31",
+      "delivery": {
+        "count": 0,
+        "durationSumDays": 0
+      },
+      "deployments": {
+        "prod": {
+          "count": 0,
+          "failed": 0
+        },
+        "uat": {
+          "count": 0,
+          "failed": 0
+        }
+      },
+      "hours": [
+        {
+          "counts": {
+            "forwardMoves": 0,
+            "itemsDelivered": 0,
+            "itemsStarted": 0,
+            "itemsStopped": 0,
+            "netThroughput": 0,
+            "rework": 0,
+            "wipEndOfHour": 0
+          },
+          "delivery": {
+            "count": 0,
+            "durationSumDays": 0
+          },
+          "deployments": {},
+          "hour": "2026-12-31T00:00-05:00",
+          "hourOfDay": 0,
+          "label": "2026-12-31 00:00 EST"
+        }
+      ],
+      "isoWeek": "2026-W53"
     }
   ],
   "name": "Annika Palermo",
@@ -3808,7 +3856,7 @@
       "rework": 0,
       "wipEndOfDay": 0
     },
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "delivery": {
       "count": 0,
       "durationSumDays": 0
@@ -3839,9 +3887,9 @@
           "durationSumDays": 0
         },
         "deployments": {},
-        "hour": "2026-12-31T00:00-05:00",
+        "hour": "2027-01-01T00:00-05:00",
         "hourOfDay": 0,
-        "label": "2026-12-31 00:00 EST"
+        "label": "2027-01-01 00:00 EST"
       }
     ],
     "isoWeek": "2026-W53"
